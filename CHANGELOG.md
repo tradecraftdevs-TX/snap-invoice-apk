@@ -2,6 +2,34 @@
 
 All notable changes to SnapInvoice are listed here. / Todos los cambios importantes de SnapInvoice se anotan aquí.
 
+## v2 (1.1.0) - 2026-12-25
+
+### Español
+- Perfil del negocio mejorado, con vista previa en vivo del encabezado de tu factura.
+- Ajuste del logo en un toque: tamaño (chico, mediano o grande), forma (original, redondeado o circular), posición (izquierda, centro o derecha) y ajuste (completo o llenar).
+- Barra de ajuste rápido: cambia color, plantilla, forma de cobro y logo en 1 toque, y guárdalo en tu perfil.
+- Pagos parciales: registra abonos y mira el saldo pendiente.
+- Sello de pagado en las facturas liquidadas.
+- Encabezados de sección y reordenamiento de conceptos.
+- Importa clientes desde tus contactos.
+- Enlace de pago con código QR.
+- Recordatorios de pago para facturas pendientes.
+- Mensaje inteligente al compartir tu factura.
+- Nombres de archivo más claros al exportar.
+
+### English
+- Improved business profile, with a live preview of your invoice header.
+- One-tap logo adjustment: size (small, medium or large), shape (original, rounded or circle), position (left, center or right) and fit (full or fill).
+- Quick style bar: change color, template, billing mode and logo in 1 tap, and save it to your profile.
+- Partial payments: record payments and see the balance due.
+- Paid stamp on fully paid invoices.
+- Section headers and item reordering.
+- Import clients from your contacts.
+- Payment link with QR code.
+- Payment reminders for pending invoices.
+- Smart message when sharing your invoice.
+- Clearer file names when exporting.
+
 ## v1 (1.0.0) - 2026-12-24
 
 ### Español
