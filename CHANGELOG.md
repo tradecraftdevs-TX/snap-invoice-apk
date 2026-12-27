@@ -2,6 +2,30 @@
 
 All notable changes to SnapInvoice are listed here. / Todos los cambios importantes de SnapInvoice se anotan aquí.
 
+## v3 (1.2.0) - 2026-12-27
+
+### Español
+- Corrige que la app se cerraba al abrir (se iniciaba y se cerraba sola).
+- Órdenes de cambio para trabajos extra.
+- Gastos del trabajo y ganancia neta.
+- Firma de aprobación del cliente (opcional).
+- Anular facturas sin saltos en la numeración y recordatorios en 3 niveles.
+- Repetir facturas y paquetes de trabajo.
+- Tonos de recordatorio y reportes por mes y por año.
+- Pantalla de Funciones Extras.
+- Instalación: instala esta versión encima de la v2, sin desinstalar, para conservar tus datos.
+
+### English
+- Fixes the app closing right after opening (it started and then closed by itself).
+- Change orders for extra work.
+- Job expenses and net profit.
+- Optional client approval signature.
+- Void invoices without numbering gaps and 3-level reminders.
+- Repeat invoices and work packages.
+- Reminder tones and monthly and yearly reports.
+- Extra Features screen.
+- Installation: install this version over v2, without uninstalling, to keep your data.
+
 ## v2 (1.1.0) - 2026-12-25
 
 ### Español

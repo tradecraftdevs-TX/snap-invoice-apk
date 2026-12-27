@@ -23,3 +23,27 @@ SnapInvoice de **TradeCraft Devs** es una app de Android para crear facturas y p
 The latest APK will be published in the [Releases](https://github.com/tradecraftdevs-TX/snap-invoice-apk/releases) section.
 
 La APK más reciente se publicará en la sección de [Releases](https://github.com/tradecraftdevs-TX/snap-invoice-apk/releases).
+
+## Latest version / Última versión: v3 (1.2.0) - 2026-12-27
+
+### Español
+- Corrige que la app se cerraba al abrir (se iniciaba y se cerraba sola).
+- Órdenes de cambio para trabajos extra.
+- Gastos del trabajo y ganancia neta.
+- Firma de aprobación del cliente (opcional).
+- Anular facturas sin saltos en la numeración y recordatorios en 3 niveles.
+- Repetir facturas y paquetes de trabajo.
+- Tonos de recordatorio y reportes por mes y por año.
+- Pantalla de Funciones Extras.
+- Instalación: instala esta versión encima de la v2, sin desinstalar, para conservar tus datos.
+
+### English
+- Fixes the app closing right after opening (it started and then closed by itself).
+- Change orders for extra work.
+- Job expenses and net profit.
+- Optional client approval signature.
+- Void invoices without numbering gaps and 3-level reminders.
+- Repeat invoices and work packages.
+- Reminder tones and monthly and yearly reports.
+- Extra Features screen.
+- Installation: install this version over v2, without uninstalling, to keep your data.
