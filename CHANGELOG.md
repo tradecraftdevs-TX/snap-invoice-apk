@@ -2,6 +2,20 @@
 
 All notable changes to SnapInvoice are listed here. / Todos los cambios importantes de SnapInvoice se anotan aquí.
 
+## v4 (1.3.0) - 2026-12-27
+
+### Español
+- Nueva pantalla «Acerca de» en Ajustes con la información de la app, sus funciones y la versión.
+- La búsqueda de actualizaciones ahora es más confiable.
+- Mejoras menores y correcciones generales.
+- Instalación: instala esta versión encima de la v3, sin desinstalar, para conservar tus datos.
+
+### English
+- New "About" screen in Settings with app details, features, and version.
+- Update checks are now more reliable.
+- Minor improvements and general fixes.
+- Installation: install this version over v3, without uninstalling, to keep your data.
+
 ## v3 (1.2.0) - 2026-12-27
 
 ### Español
