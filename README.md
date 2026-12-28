@@ -39,19 +39,17 @@ SnapInvoice es una app de Android para crear facturas y presupuestos profesional
 2. Abre el archivo descargado y permite instalar apps desde tu navegador o gestor de archivos si el sistema te lo pide.
 3. Si ya tienes una versión anterior de SnapInvoice, instala la nueva encima sin desinstalar para conservar tus datos.
 
-## Latest version / Última versión: v4 (1.3.0) - 2026-12-27
+## Latest version / Última versión: v5 (1.4.0) - 2026-12-28
 
 ### Español
-- Nueva pantalla «Acerca de» en Ajustes con la información de la app, sus funciones y la versión.
-- La búsqueda de actualizaciones ahora es más confiable.
-- Mejoras menores y correcciones generales.
-- Instalación: instala esta versión encima de la v3, sin desinstalar, para conservar tus datos.
+- Nueva pantalla Premium (próximamente).
+- Mejoras internas.
+- Instalación: instala esta versión encima de la v4, sin desinstalar, para conservar tus datos.
 
 ### English
-- New "About" screen in Settings with app details, features, and version.
-- Update checks are now more reliable.
-- Minor improvements and general fixes.
-- Installation: install this version over v3, without uninstalling, to keep your data.
+- New Premium screen (coming soon).
+- Internal improvements.
+- Installation: install this version over v4, without uninstalling, to keep your data.
 
 ---
 
