@@ -2,6 +2,18 @@
 
 All notable changes to SnapInvoice are listed here. / Todos los cambios importantes de SnapInvoice se anotan aquí.
 
+## v5 (1.4.0) - 2026-12-28
+
+### Español
+- Nueva pantalla Premium (próximamente).
+- Mejoras internas.
+- Instalación: instala esta versión encima de la v4, sin desinstalar, para conservar tus datos.
+
+### English
+- New Premium screen (coming soon).
+- Internal improvements.
+- Installation: install this version over v4, without uninstalling, to keep your data.
+
 ## v4 (1.3.0) - 2026-12-27
 
 ### Español
